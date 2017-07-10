@@ -1,3 +1,0 @@
-Welcome to the Wizard wiki!
-
-Na sociedade atual é ampla a busca pela automação de funções que auxiliem e facilitem o processo de gerenciamento de determinados eventos. Por isso, o sistema desenvolvido neste trabalho se apresenta como uma ferramenta que auxilia o gerenciamento de criação de páginas web para eventos científicos. Desta forma, qualquer usuário do sistema poderá criar páginas web para eventos, sem ser necessário manusear o código-fonte. Todo o conteúdo e layout é gerado através do questionário do tipo Wizard. Assim, além de facilitar o manuseio de informação na página do evento, o sistema promove a interatividade para os usuários que não possuem nenhum tipo de conhecimento de desenvolvimento de páginas web.
